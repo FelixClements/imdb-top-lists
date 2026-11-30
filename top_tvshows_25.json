@@ -4,16 +4,28 @@
     "tvdbId": 463695
   },
   {
-    "title": "MobLand",
-    "tvdbId": 446831
-  },
-  {
     "title": "The Lord of the Rings: The Rings of Power",
     "tvdbId": 367506
   },
   {
+    "title": "The Hunting Wives",
+    "tvdbId": 440472
+  },
+  {
+    "title": "MobLand",
+    "tvdbId": 446831
+  },
+  {
     "title": "Dexter: Resurrection",
     "tvdbId": 452595
+  },
+  {
+    "title": "From",
+    "tvdbId": 401003
+  },
+  {
+    "title": "Percy Jackson and the Olympians",
+    "tvdbId": 415151
   },
   {
     "title": "Black Doves",
@@ -24,68 +36,60 @@
     "tvdbId": 399731
   },
   {
-    "title": "Percy Jackson and the Olympians",
-    "tvdbId": 415151
-  },
-  {
-    "title": "VisionQuest",
-    "tvdbId": 426606
-  },
-  {
-    "title": "From",
-    "tvdbId": 401003
-  },
-  {
-    "title": "Slow Horses",
-    "tvdbId": 372264
+    "title": "Black Clover",
+    "tvdbId": 331753
   },
   {
     "title": "Tulsa King",
     "tvdbId": 413215
   },
   {
-    "title": "Black Clover",
-    "tvdbId": 331753
-  },
-  {
-    "title": "Rivals",
-    "tvdbId": 429920
-  },
-  {
-    "title": "The Mentalist",
-    "tvdbId": 82459
-  },
-  {
-    "title": "East of Eden",
-    "tvdbId": 430034
+    "title": "VisionQuest",
+    "tvdbId": 426606
   },
   {
     "title": "The Gilded Age",
     "tvdbId": 364412
   },
   {
+    "title": "Slow Horses",
+    "tvdbId": 372264
+  },
+  {
+    "title": "The Mentalist",
+    "tvdbId": 82459
+  },
+  {
     "title": "Game of Thrones",
     "tvdbId": 121361
   },
   {
-    "title": "3 Body Problem",
-    "tvdbId": 411959
+    "title": "Rivals",
+    "tvdbId": 429920
   },
   {
-    "title": "The Terminal List",
-    "tvdbId": 399917
+    "title": "East of Eden",
+    "tvdbId": 430034
   },
   {
     "title": "Breaking Bad",
     "tvdbId": 81189
   },
   {
-    "title": "Presumed Innocent",
-    "tvdbId": 415738
+    "title": "Sweetpea",
+    "tvdbId": 421654
   },
   {
-    "title": "Carrie",
-    "tvdbId": 455755
+    "title": "Ted Lasso",
+    "tvdbId": 383203
+  },
+  {
+    "title": "The Lowdown",
+    "tvdbId": 450085
+  },
+  {
+    "title": "The Terminal List",
+    "tvdbId": 399917
   },
   {
     "title": "The Diplomat",
@@ -94,9 +98,5 @@
   {
     "title": "The Gentlemen",
     "tvdbId": 426845
-  },
-  {
-    "title": "Ted Lasso",
-    "tvdbId": 383203
   }
 ]
